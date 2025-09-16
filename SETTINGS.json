@@ -1,0 +1,12 @@
+{
+    "text_model": "default",
+    "image_model": "flux-pro",
+    "video_api_key": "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",
+    "maintenance": false,
+    "sticker_loading": "CAACAgIAAxkBAAEOShhn-kFdUfbTXm40nrb9bjgY-w5IOgACLG4AAiGI0Uu8BUgX06P9fjYE",
+    "sticker_error": "CAACAgIAAxkBAAEBRxBoJNHz4MwhceGyiaKjSJVltce0pAACKHUAAl9fKEnddkH7Hwfm0zYE",
+    "sticker_welcome": "CAACAgIAAxkDAAInqGgkNPNl9HoZ50knPornjgMU-fFPAAKPfQACb-tISDzOEjdVUlETNgQ",
+    "sticker_profile": "CAACAgIAAxkDAAInq2gkNPjj7_QoZwoRB5RqUswRDMBhAAJGfQACLthJSNmWqHykcjbPNgQ",
+    "sticker_voice": "CAACAgIAAxkBAAEOvuhoEQy17_43MvIeOAOIB0QtgZ4IOgACRXEAAuXQiUhkLOyJrqGMEDYE",
+    "sticker_image": "CAACAgIAAxkBAAEOvuxoEQy81GLH_UPqLjvtUoZs7HpR2gACsXkBAAECW4hIdqF52FEl2Ok2BA"
+}
